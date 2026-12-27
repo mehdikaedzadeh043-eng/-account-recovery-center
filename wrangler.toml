@@ -1,6 +1,6 @@
-name = "account-recovery-center-demo"
+name = "account-recovery-centera"
 main = "worker.js"
-compatibility_date = "2026-12-28"
+compatibility_date = "2026-12-27"
 
 [assets]
 directory = "./public"
