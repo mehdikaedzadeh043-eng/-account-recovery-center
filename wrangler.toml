@@ -1,0 +1,8 @@
+name = "account-recovery-center-demo"
+main = "worker.js"
+compatibility_date = "2026-12-28"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
